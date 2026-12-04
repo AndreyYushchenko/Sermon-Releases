@@ -25,7 +25,7 @@
 <script>try{var t=localStorage.getItem('sermon-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 <link rel="icon" type="image/png" href="../assets/favicon.png">
 <link rel="preload" href="../assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../site.css?v=cff6c19fe6">
+<link rel="stylesheet" href="../site.css?v=cab7f5d7d7">
 <link rel="alternate" hreflang="en" href="https://andreyyushchenko.github.io/Sermon-Releases/">
 <link rel="alternate" hreflang="uk" href="https://andreyyushchenko.github.io/Sermon-Releases/uk/">
 <link rel="alternate" hreflang="ru" href="https://andreyyushchenko.github.io/Sermon-Releases/ru/">
@@ -130,7 +130,24 @@
     <div class="wrap">
       <div class="nf-carousel rise" aria-roledescription="carousel">
         <div class="nf-track">
-          <article class="card newfeat is-active" aria-roledescription="slide" data-ms="12000">
+          <article class="card newfeat is-active" aria-roledescription="slide" data-ms="9000">
+            <div class="newfeat-text">
+              <span class="eyebrow"><span class="dot"></span>Nou</span>
+              <h2>Stil de Crăciun. <span class="muted">Sărbătoare pe fiecare ecran.</span></h2>
+              <p>Zăpadă, ghirlandă și crenguțe de brad în program și pe telefon, plus o pictogramă de sărbătoare.</p>
+            </div>
+            <div class="multi nf-shot"><img src="../assets/xmas-app.jpg" alt="Sermon în stil de Crăciun: zăpadă, ghirlandă, crenguțe de brad" width="1600" height="762" loading="lazy"></div>
+          </article>
+          <article class="card newfeat" aria-roledescription="slide" data-ms="9000">
+            <div class="newfeat-text">
+              <span class="eyebrow"><span class="dot"></span>Nou</span>
+              <h2>Telecomanda pe iPhone și Android. <span class="muted">Acum pentru toți.</span></h2>
+              <p>Sermon Remote e disponibil pentru toți: iPhone și iPad în App Store, Android pe acest site.</p>
+              <div class="nf-apps"><a class="btn btn-dark btn-md" data-appstore href="https://apps.apple.com/app/id6842716622">Descarcă din App Store</a><a class="btn btn-light btn-md" href="../android/sermon-remote.apk" download>Descarcă pentru Android</a></div>
+            </div>
+            <div class="multi nf-phone"><img src="../assets/remote-xmas.jpg" alt="Sermon Remote pe telefon" width="660" height="1434" loading="lazy"></div>
+          </article>
+          <article class="card newfeat" aria-roledescription="slide" data-ms="12000">
             <div class="newfeat-text">
               <span class="eyebrow"><span class="dot"></span>Nou</span>
               <h2>Mai multe ecrane. <span class="muted">Prezentarea unde trebuie.</span></h2>
@@ -162,7 +179,7 @@
             </div>
           </article>
         </div>
-        <div class="nf-dots"><button type="button" class="on" aria-label="1"></button><button type="button" aria-label="2"></button></div>
+        <div class="nf-dots"><button type="button" class="on" aria-label="1"></button><button type="button" aria-label="2"></button><button type="button" aria-label="3"></button><button type="button" aria-label="4"></button></div>
       </div>
     </div>
   </section>
@@ -252,8 +269,10 @@
         <div class="dl-card" data-card="mac"><svg class="os"><use href="#i-apple"/></svg><h3>macOS</h3><p>macOS 11 sau mai nou</p>
           <a class="btn btn-dark" data-os="mac" href="https://github.com/AndreyYushchenko/Sermon-Releases/releases/latest">Descarcă pentru Mac</a></div>
       
-        <div class="dl-card" data-card="ios"><svg class="os ios" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M11 18h2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><h3>iPhone și iPad</h3><p>Telecomanda pentru Sermon de pe computer</p>
-          <span class="btn btn-light soon">În curând în App Store</span></div>
+        <div class="dl-card" data-card="ios"><svg class="os ios" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M11 18h2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><h3>iPhone și iPad</h3><p>Telecomanda pentru Sermon de pe computer · iOS 15+</p>
+          <a class="btn btn-dark" data-appstore href="https://apps.apple.com/app/id6842716622">Descarcă din App Store</a></div>
+        <div class="dl-card" data-card="android"><svg class="os" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 16.5a7.5 7.5 0 0 1 15 0Z" fill="currentColor"/><path d="M7.6 9.6 6 7M16.4 9.6 18 7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="9" cy="13.4" r="1" fill="var(--card)"/><circle cx="15" cy="13.4" r="1" fill="var(--card)"/></svg><h3>Android</h3><p>Telecomanda pentru Sermon de pe computer · Android 7+</p>
+          <a class="btn btn-dark" href="../android/sermon-remote.apk" download>Descarcă pentru Android</a></div>
       </div>
       <p class="dl-note rise"><a href="../ro/library/">Culegeri de cântări și Biblii pentru Sermon →</a></p>
     </div>
@@ -295,16 +314,16 @@
 </main>
 <dialog class="modal news" id="news-dialog" aria-labelledby="news-title">
   <button class="modal-close" data-close aria-label="Închide"><svg class="ic"><use href="#i-x"/></svg></button>
-  <p class="news-ver">Sermon 0.7.0 beta · 28.11.2026</p>
+  <p class="news-ver">Sermon 0.8.0 beta · 04.12.2026</p>
   <h2 id="news-title">Ce e nou în Sermon</h2>
   <ul class="news-list">
-    <li><b>Biblia</b>Scrieți „ioan 3 16” și capitolul e deschis; mai departe cu săgețile</li>
-    <li><b>Versete pe diapozitiv</b>Alegeți câte versete pe un diapozitiv; textul se micșorează singur</li>
-    <li><b>Mai multe ecrane</b>Pe un monitor sau pe toate, schimbat dintr-un clic</li>
-    <li><b>Traduceri ale Bibliei</b>Și OSIS, USFX, USFM, MyBible, e-Sword și theWord</li>
-    <li><b>Numele părților cântării</b>Stânga, centru sau dreapta, cu mărimea ei; textul nu sare</li>
-    <li><b>Meniuri și liste</b>Aceleași meniuri ordonate peste tot</li>
-    <li><b>Căutarea cântărilor</b>Text închis, clar</li>
+    <li><b>Stil de Crăciun</b>Zăpadă, ghirlandă și crenguțe de brad în program și pe telefon, o pictogramă de sărbătoare</li>
+    <li><b>Sermon Remote pe iPhone și Android</b>Disponibil pentru toți: iPhone și iPad în App Store, Android pe site</li>
+    <li><b>Căutare în Biblie</b>Literele mari și mici nu mai contează: „la început” găsește „La început”</li>
+    <li><b>Strofe în textul cântării</b>Un clic pe strofă o alege, F5 sau dublu clic o afișează; chenar colorat ca la diapozitive</li>
+    <li><b>Tonalitatea cântării</b>„Tonalitate: G” sau doar „G” pe primul diapozitiv, după primul acord</li>
+    <li><b>Acorduri pe telefon</b>Peste tot: telecomandă, tabletă și cântări, când acordurile sunt pornite pe computer</li>
+    <li><b>Actualizări pe Android</b>Aplicația oferă singură actualizarea și o instalează</li>
   </ul>
   <div class="news-actions">
     <a class="btn btn-dark btn-md" href="#download" data-close>Descarcă</a>
@@ -318,11 +337,11 @@
     <span class="copy">© 2026 Sermon</span>
   </div>
 </footer>
-<aside class="nw" data-ver="0.7.0 beta" aria-label="Versiune nouă" hidden>
+<aside class="nw" data-ver="0.8.0 beta" aria-label="Versiune nouă" hidden>
   <button class="nw-x" type="button" aria-label="Închide"><svg class="ic" style="width:16px;height:16px"><use href="#i-x"/></svg></button>
-  <p class="nw-top"><span class="nw-dot"></span>Versiune nouă · 28.11.2026</p>
-  <p class="nw-ver">Sermon 0.7.0 beta</p>
-  <ul class="nw-list"><li>Biblia</li><li>Versete pe diapozitiv</li><li>Mai multe ecrane</li><li>Traduceri ale Bibliei</li><li>Numele părților cântării</li><li>Meniuri și liste</li><li>Căutarea cântărilor</li></ul>
+  <p class="nw-top"><span class="nw-dot"></span>Versiune nouă · 04.12.2026</p>
+  <p class="nw-ver">Sermon 0.8.0 beta</p>
+  <ul class="nw-list"><li>Stil de Crăciun</li><li>Sermon Remote pe iPhone și Android</li><li>Căutare în Biblie</li><li>Strofe în textul cântării</li><li>Tonalitatea cântării</li><li>Acorduri pe telefon</li><li>Actualizări pe Android</li></ul>
   <a class="nw-go" href="../ro/changes/">Toate schimbările<svg class="ic" style="width:15px;height:15px"><use href="#i-arrow"/></svg></a>
 </aside>
 <dialog class="modal" tabindex="-1" id="support-dialog" aria-labelledby="support-title">
@@ -359,6 +378,6 @@
   <p>Sermon funcționează pe Windows și macOS. Deschide această pagină pe computer pentru a-l descărca. Aplicația pentru iOS vine în curând.</p>
   <div class="modal-actions"><button class="btn btn-blue" data-close>Închide</button></div>
 </dialog>
-<script src="../site.js?v=4e452b942f"></script>
+<script src="../site.js?v=73941beebc"></script>
 </body>
 </html>

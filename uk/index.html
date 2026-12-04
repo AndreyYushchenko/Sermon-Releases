@@ -26,7 +26,7 @@
 <link rel="icon" type="image/png" href="../assets/favicon.png">
 <link rel="preload" href="../assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/inter-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../site.css?v=cff6c19fe6">
+<link rel="stylesheet" href="../site.css?v=cab7f5d7d7">
 <link rel="alternate" hreflang="en" href="https://andreyyushchenko.github.io/Sermon-Releases/">
 <link rel="alternate" hreflang="uk" href="https://andreyyushchenko.github.io/Sermon-Releases/uk/">
 <link rel="alternate" hreflang="ru" href="https://andreyyushchenko.github.io/Sermon-Releases/ru/">
@@ -131,7 +131,24 @@
     <div class="wrap">
       <div class="nf-carousel rise" aria-roledescription="carousel">
         <div class="nf-track">
-          <article class="card newfeat is-active" aria-roledescription="slide" data-ms="12000">
+          <article class="card newfeat is-active" aria-roledescription="slide" data-ms="9000">
+            <div class="newfeat-text">
+              <span class="eyebrow"><span class="dot"></span>Новинка</span>
+              <h2>Різдвяний стиль. <span class="muted">Свято на кожному екрані.</span></h2>
+              <p>Сніг, гірлянда та ялинкові гілки в програмі й на телефоні, і святкова іконка.</p>
+            </div>
+            <div class="multi nf-shot"><img src="../assets/xmas-app.jpg" alt="Sermon у різдвяному стилі: сніг, гірлянда, ялинкові гілки" width="1600" height="762" loading="lazy"></div>
+          </article>
+          <article class="card newfeat" aria-roledescription="slide" data-ms="9000">
+            <div class="newfeat-text">
+              <span class="eyebrow"><span class="dot"></span>Новинка</span>
+              <h2>Пульт на iPhone і Android. <span class="muted">Уже для всіх.</span></h2>
+              <p>Sermon Remote у відкритому доступі: для iPhone та iPad в App Store, для Android на сайті.</p>
+              <div class="nf-apps"><a class="btn btn-dark btn-md" data-appstore href="https://apps.apple.com/app/id6842716622">Завантажити в App Store</a><a class="btn btn-light btn-md" href="../android/sermon-remote.apk" download>Завантажити для Android</a></div>
+            </div>
+            <div class="multi nf-phone"><img src="../assets/remote-xmas.jpg" alt="Sermon Remote на телефоні" width="660" height="1434" loading="lazy"></div>
+          </article>
+          <article class="card newfeat" aria-roledescription="slide" data-ms="12000">
             <div class="newfeat-text">
               <span class="eyebrow"><span class="dot"></span>Новинка</span>
               <h2>Кілька екранів. <span class="muted">Показ там, де треба.</span></h2>
@@ -163,7 +180,7 @@
             </div>
           </article>
         </div>
-        <div class="nf-dots"><button type="button" class="on" aria-label="1"></button><button type="button" aria-label="2"></button></div>
+        <div class="nf-dots"><button type="button" class="on" aria-label="1"></button><button type="button" aria-label="2"></button><button type="button" aria-label="3"></button><button type="button" aria-label="4"></button></div>
       </div>
     </div>
   </section>
@@ -253,8 +270,10 @@
         <div class="dl-card" data-card="mac"><svg class="os"><use href="#i-apple"/></svg><h3>macOS</h3><p>macOS 11 або новіша</p>
           <a class="btn btn-dark" data-os="mac" href="https://github.com/AndreyYushchenko/Sermon-Releases/releases/latest">Завантажити для Mac</a></div>
       
-        <div class="dl-card" data-card="ios"><svg class="os ios" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M11 18h2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><h3>iPhone та iPad</h3><p>Пульт для Sermon на комп’ютері</p>
-          <span class="btn btn-light soon">Незабаром в App Store</span></div>
+        <div class="dl-card" data-card="ios"><svg class="os ios" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M11 18h2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><h3>iPhone та iPad</h3><p>Пульт для Sermon на комп’ютері · iOS 15+</p>
+          <a class="btn btn-dark" data-appstore href="https://apps.apple.com/app/id6842716622">Завантажити в App Store</a></div>
+        <div class="dl-card" data-card="android"><svg class="os" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 16.5a7.5 7.5 0 0 1 15 0Z" fill="currentColor"/><path d="M7.6 9.6 6 7M16.4 9.6 18 7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="9" cy="13.4" r="1" fill="var(--card)"/><circle cx="15" cy="13.4" r="1" fill="var(--card)"/></svg><h3>Android</h3><p>Пульт для Sermon на комп’ютері · Android 7+</p>
+          <a class="btn btn-dark" href="../android/sermon-remote.apk" download>Завантажити для Android</a></div>
       </div>
       <p class="dl-note rise"><a href="../uk/library/">Збірники пісень і Біблії для Sermon →</a></p>
     </div>
@@ -296,16 +315,16 @@
 </main>
 <dialog class="modal news" id="news-dialog" aria-labelledby="news-title">
   <button class="modal-close" data-close aria-label="Закрити"><svg class="ic"><use href="#i-x"/></svg></button>
-  <p class="news-ver">Sermon 0.7.0 beta · 28.11.2026</p>
+  <p class="news-ver">Sermon 0.8.0 beta · 04.12.2026</p>
   <h2 id="news-title">Що нового в Sermon</h2>
   <ul class="news-list">
-    <li><b>Біблія</b>Набрали «ін 3 16», і розділ уже відкритий; далі стрілками по розділу</li>
-    <li><b>Вірші на слайді</b>Скільки віршів на слайді, обираєте ви; текст сам зменшується</li>
-    <li><b>Кілька екранів</b>На один чи на всі монітори, перемикання одним кліком</li>
-    <li><b>Переклади Біблії</b>Також OSIS, USFX, USFM, MyBible, e-Sword і theWord</li>
-    <li><b>Назва частини пісні</b>Ліворуч, по центру чи праворуч, свого розміру; текст не стрибає</li>
-    <li><b>Меню і списки</b>Однакові охайні меню всюди</li>
-    <li><b>Пошук пісень</b>Чіткий темний текст</li>
+    <li><b>Різдвяний стиль</b>Сніг, гірлянда та ялинкові гілки в програмі й на телефоні, святкова іконка</li>
+    <li><b>Sermon Remote на iPhone і Android</b>У відкритому доступі: для iPhone та iPad в App Store, для Android на сайті</li>
+    <li><b>Пошук у Біблії</b>Регістр неважливий: «на початку» знаходить «На початку»</li>
+    <li><b>Куплети в тексті пісні</b>Клік по куплету обирає його, F5 або подвійний клік виводить; кольорова рамка, як у слайдів</li>
+    <li><b>Тональність пісні</b>«Тональність: G» або просто «G» на першому слайді, за першим акордом</li>
+    <li><b>Акорди на телефоні</b>Усюди: у пульті, на планшеті й у піснях, якщо акорди увімкнені на комп’ютері</li>
+    <li><b>Оновлення на Android</b>Застосунок сам пропонує оновлення й встановлює його</li>
   </ul>
   <div class="news-actions">
     <a class="btn btn-dark btn-md" href="#download" data-close>Завантажити</a>
@@ -319,11 +338,11 @@
     <span class="copy">© 2026 Sermon</span>
   </div>
 </footer>
-<aside class="nw" data-ver="0.7.0 beta" aria-label="Нова версія" hidden>
+<aside class="nw" data-ver="0.8.0 beta" aria-label="Нова версія" hidden>
   <button class="nw-x" type="button" aria-label="Закрити"><svg class="ic" style="width:16px;height:16px"><use href="#i-x"/></svg></button>
-  <p class="nw-top"><span class="nw-dot"></span>Нова версія · 28.11.2026</p>
-  <p class="nw-ver">Sermon 0.7.0 beta</p>
-  <ul class="nw-list"><li>Біблія</li><li>Вірші на слайді</li><li>Кілька екранів</li><li>Переклади Біблії</li><li>Назва частини пісні</li><li>Меню і списки</li><li>Пошук пісень</li></ul>
+  <p class="nw-top"><span class="nw-dot"></span>Нова версія · 04.12.2026</p>
+  <p class="nw-ver">Sermon 0.8.0 beta</p>
+  <ul class="nw-list"><li>Різдвяний стиль</li><li>Sermon Remote на iPhone і Android</li><li>Пошук у Біблії</li><li>Куплети в тексті пісні</li><li>Тональність пісні</li><li>Акорди на телефоні</li><li>Оновлення на Android</li></ul>
   <a class="nw-go" href="../uk/changes/">Усі зміни<svg class="ic" style="width:15px;height:15px"><use href="#i-arrow"/></svg></a>
 </aside>
 <dialog class="modal" tabindex="-1" id="support-dialog" aria-labelledby="support-title">
@@ -360,6 +379,6 @@
   <p>Sermon працює на Windows і macOS. Відкрийте цю сторінку на комп’ютері, щоб завантажити програму. Застосунок для iOS скоро з’явиться.</p>
   <div class="modal-actions"><button class="btn btn-blue" data-close>Закрити</button></div>
 </dialog>
-<script src="../site.js?v=4e452b942f"></script>
+<script src="../site.js?v=73941beebc"></script>
 </body>
 </html>

@@ -25,7 +25,7 @@
 <script>try{var t=localStorage.getItem('sermon-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 <link rel="icon" type="image/png" href="../assets/favicon.png">
 <link rel="preload" href="../assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../site.css?v=cff6c19fe6">
+<link rel="stylesheet" href="../site.css?v=cab7f5d7d7">
 <link rel="alternate" hreflang="en" href="https://andreyyushchenko.github.io/Sermon-Releases/">
 <link rel="alternate" hreflang="uk" href="https://andreyyushchenko.github.io/Sermon-Releases/uk/">
 <link rel="alternate" hreflang="ru" href="https://andreyyushchenko.github.io/Sermon-Releases/ru/">
@@ -130,7 +130,24 @@
     <div class="wrap">
       <div class="nf-carousel rise" aria-roledescription="carousel">
         <div class="nf-track">
-          <article class="card newfeat is-active" aria-roledescription="slide" data-ms="12000">
+          <article class="card newfeat is-active" aria-roledescription="slide" data-ms="9000">
+            <div class="newfeat-text">
+              <span class="eyebrow"><span class="dot"></span>새 기능</span>
+              <h2>크리스마스 스타일. <span class="muted">모든 화면에 축제 분위기.</span></h2>
+              <p>프로그램과 휴대폰에 눈, 전구 장식, 전나무 가지, 그리고 축제 아이콘.</p>
+            </div>
+            <div class="multi nf-shot"><img src="../assets/xmas-app.jpg" alt="크리스마스 스타일의 Sermon: 눈, 전구 장식, 전나무 가지" width="1600" height="762" loading="lazy"></div>
+          </article>
+          <article class="card newfeat" aria-roledescription="slide" data-ms="9000">
+            <div class="newfeat-text">
+              <span class="eyebrow"><span class="dot"></span>새 기능</span>
+              <h2>iPhone과 Android 리모컨. <span class="muted">이제 누구나.</span></h2>
+              <p>Sermon Remote를 누구나 쓸 수 있습니다: iPhone과 iPad는 App Store, Android는 이 사이트에서.</p>
+              <div class="nf-apps"><a class="btn btn-dark btn-md" data-appstore href="https://apps.apple.com/app/id6842716622">App Store에서 다운로드</a><a class="btn btn-light btn-md" href="../android/sermon-remote.apk" download>Android용 다운로드</a></div>
+            </div>
+            <div class="multi nf-phone"><img src="../assets/remote-xmas.jpg" alt="휴대폰의 Sermon Remote" width="660" height="1434" loading="lazy"></div>
+          </article>
+          <article class="card newfeat" aria-roledescription="slide" data-ms="12000">
             <div class="newfeat-text">
               <span class="eyebrow"><span class="dot"></span>새 기능</span>
               <h2>여러 화면. <span class="muted">원하는 곳에 출력.</span></h2>
@@ -162,7 +179,7 @@
             </div>
           </article>
         </div>
-        <div class="nf-dots"><button type="button" class="on" aria-label="1"></button><button type="button" aria-label="2"></button></div>
+        <div class="nf-dots"><button type="button" class="on" aria-label="1"></button><button type="button" aria-label="2"></button><button type="button" aria-label="3"></button><button type="button" aria-label="4"></button></div>
       </div>
     </div>
   </section>
@@ -252,8 +269,10 @@
         <div class="dl-card" data-card="mac"><svg class="os"><use href="#i-apple"/></svg><h3>macOS</h3><p>macOS 11 이상</p>
           <a class="btn btn-dark" data-os="mac" href="https://github.com/AndreyYushchenko/Sermon-Releases/releases/latest">Mac용 다운로드</a></div>
       
-        <div class="dl-card" data-card="ios"><svg class="os ios" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M11 18h2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><h3>iPhone 및 iPad</h3><p>컴퓨터의 Sermon용 리모컨</p>
-          <span class="btn btn-light soon">App Store 출시 예정</span></div>
+        <div class="dl-card" data-card="ios"><svg class="os ios" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M11 18h2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><h3>iPhone 및 iPad</h3><p>컴퓨터의 Sermon용 리모컨 · iOS 15+</p>
+          <a class="btn btn-dark" data-appstore href="https://apps.apple.com/app/id6842716622">App Store에서 다운로드</a></div>
+        <div class="dl-card" data-card="android"><svg class="os" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 16.5a7.5 7.5 0 0 1 15 0Z" fill="currentColor"/><path d="M7.6 9.6 6 7M16.4 9.6 18 7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="9" cy="13.4" r="1" fill="var(--card)"/><circle cx="15" cy="13.4" r="1" fill="var(--card)"/></svg><h3>Android</h3><p>컴퓨터의 Sermon용 리모컨 · Android 7+</p>
+          <a class="btn btn-dark" href="../android/sermon-remote.apk" download>Android용 다운로드</a></div>
       </div>
       <p class="dl-note rise"><a href="../ko/library/">Sermon용 찬양집과 성경 →</a></p>
     </div>
@@ -295,16 +314,16 @@
 </main>
 <dialog class="modal news" id="news-dialog" aria-labelledby="news-title">
   <button class="modal-close" data-close aria-label="닫기"><svg class="ic"><use href="#i-x"/></svg></button>
-  <p class="news-ver">Sermon 0.7.0 beta · 2026. 11. 28.</p>
+  <p class="news-ver">Sermon 0.8.0 beta · 2026. 12. 4.</p>
   <h2 id="news-title">Sermon의 새로운 점</h2>
   <ul class="news-list">
-    <li><b>성경</b>“요 3 16”을 입력하면 장이 열리고, 화살표로 계속 읽습니다</li>
-    <li><b>슬라이드당 구절</b>한 슬라이드에 몇 구절을 둘지 직접 고르고, 글자는 자동으로 맞춰집니다</li>
-    <li><b>여러 화면</b>한 모니터 또는 모든 모니터에, 클릭 한 번으로 전환</li>
-    <li><b>성경 번역본</b>OSIS, USFX, USFM, MyBible, e-Sword, theWord도 가능</li>
-    <li><b>곡 파트 이름</b>왼쪽, 가운데, 오른쪽에 원하는 크기로; 가사가 튀지 않습니다</li>
-    <li><b>메뉴와 목록</b>어디서나 같은 깔끔한 메뉴</li>
-    <li><b>곡 검색</b>또렷한 진한 글자</li>
+    <li><b>크리스마스 스타일</b>프로그램과 휴대폰에 눈, 전구 장식, 전나무 가지, 축제 아이콘</li>
+    <li><b>iPhone과 Android용 Sermon Remote</b>누구나 사용 가능: iPhone과 iPad는 App Store, Android는 사이트에서</li>
+    <li><b>성경 검색</b>대소문자와 상관없이 찾습니다</li>
+    <li><b>가사 속 절</b>절을 클릭하면 선택, F5나 더블클릭으로 표시; 슬라이드처럼 색 테두리</li>
+    <li><b>곡의 조</b>첫 코드 기준으로 첫 슬라이드에 «조: G» 또는 «G»</li>
+    <li><b>휴대폰의 코드</b>컴퓨터에서 코드를 켜면 리모컨, 태블릿, 곡 어디서나</li>
+    <li><b>Android 업데이트</b>앱이 직접 업데이트를 알리고 설치합니다</li>
   </ul>
   <div class="news-actions">
     <a class="btn btn-dark btn-md" href="#download" data-close>다운로드</a>
@@ -318,11 +337,11 @@
     <span class="copy">© 2026 Sermon</span>
   </div>
 </footer>
-<aside class="nw" data-ver="0.7.0 beta" aria-label="새 버전" hidden>
+<aside class="nw" data-ver="0.8.0 beta" aria-label="새 버전" hidden>
   <button class="nw-x" type="button" aria-label="닫기"><svg class="ic" style="width:16px;height:16px"><use href="#i-x"/></svg></button>
-  <p class="nw-top"><span class="nw-dot"></span>새 버전 · 2026. 11. 28.</p>
-  <p class="nw-ver">Sermon 0.7.0 beta</p>
-  <ul class="nw-list"><li>성경</li><li>슬라이드당 구절</li><li>여러 화면</li><li>성경 번역본</li><li>곡 파트 이름</li><li>메뉴와 목록</li><li>곡 검색</li></ul>
+  <p class="nw-top"><span class="nw-dot"></span>새 버전 · 2026. 12. 4.</p>
+  <p class="nw-ver">Sermon 0.8.0 beta</p>
+  <ul class="nw-list"><li>크리스마스 스타일</li><li>iPhone과 Android용 Sermon Remote</li><li>성경 검색</li><li>가사 속 절</li><li>곡의 조</li><li>휴대폰의 코드</li><li>Android 업데이트</li></ul>
   <a class="nw-go" href="../ko/changes/">전체 변경 사항<svg class="ic" style="width:15px;height:15px"><use href="#i-arrow"/></svg></a>
 </aside>
 <dialog class="modal" tabindex="-1" id="support-dialog" aria-labelledby="support-title">
@@ -359,6 +378,6 @@
   <p>Sermon은 Windows와 macOS에서 실행됩니다. 컴퓨터에서 이 페이지를 열어 다운로드하세요. iOS 앱은 곧 출시됩니다.</p>
   <div class="modal-actions"><button class="btn btn-blue" data-close>닫기</button></div>
 </dialog>
-<script src="../site.js?v=4e452b942f"></script>
+<script src="../site.js?v=73941beebc"></script>
 </body>
 </html>

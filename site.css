@@ -293,6 +293,11 @@ p { text-wrap: pretty; }
 .newfeat h2 .muted { color: var(--ink-3); }
 .newfeat p { margin-top: 16px; font-size: 18px; color: var(--ink-2); max-width: 400px; }
 
+.nf-shot { padding: 18px; }
+.nf-shot img { display: block; width: 100%; height: auto; border-radius: 12px; box-shadow: 0 18px 40px -18px rgba(15, 18, 25, .45), 0 0 0 1px rgba(15, 18, 25, .08); }
+.nf-phone { display: flex; justify-content: center; padding: 26px 20px 0; overflow: hidden; height: 360px; }
+.nf-phone img { width: 230px; height: auto; align-self: flex-start; border-radius: 34px; border: 7px solid #0b0c0f; box-shadow: 0 24px 50px -20px rgba(15, 18, 25, .55); }
+.nf-apps { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
 .multi { padding: 44px 36px 34px; border-radius: 24px; background: linear-gradient(160deg, #eef2fb 0%, #f1eefa 100%); }
 :root[data-theme="dark"] .multi { background: rgba(255, 255, 255, .04); }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .multi { background: rgba(255, 255, 255, .04); } }
@@ -424,8 +429,9 @@ p { text-wrap: pretty; }
 
 /* ---- Download ---- */
 .download { padding: 160px 0 0; }
-.dl { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 52px; }
-.dl-card { border-radius: var(--r-lg); background: var(--card); box-shadow: 0 0 0 1px var(--line), var(--card-shadow); padding: 40px; display: flex; flex-direction: column; gap: 6px; }
+.dl { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 52px; }
+@media (max-width: 1180px) { .dl { grid-template-columns: repeat(2, 1fr); } }
+.dl-card { border-radius: var(--r-lg); background: var(--card); box-shadow: 0 0 0 1px var(--line), var(--card-shadow); padding: 34px; display: flex; flex-direction: column; gap: 6px; }
 .dl-card svg.os { width: 40px; height: 40px; }
 .dl-card h3 { margin-top: 18px; font-size: 28px; font-weight: 750; letter-spacing: -.03em; }
 .dl-card p { color: var(--ink-3); }
@@ -883,3 +889,37 @@ button.pill:hover { box-shadow: 0 0 0 1px var(--line-2), 0 8px 20px -10px rgba(1
 @media (prefers-reduced-motion: reduce) { .nw { transition: none; } .nw-dot { animation: none; } }
 .pill .ver { margin-left: -6px; }
 @media (max-width: 440px) { button.pill b { display: none; } }
+
+/* ---- Christmas (25 November - 14 January, or ?xmas): snow, a garland,
+   snow on the menu and the main button, warm light behind the hero.
+   site.js adds html.xmas, the snow and the garland. ---- */
+.xmas-snow { position: fixed; inset: 0; z-index: 25; pointer-events: none; }
+/* The garland hangs across the top of the page and scrolls away with it
+   (fixed, the page would slide under it). The floating menu comes down under
+   it at the top and goes back up once the page moves. */
+.xmas-top { position: absolute; top: 0; left: 0; z-index: 29; pointer-events: none; }
+html.xmas .nav { top: 40px; transition: top .25s ease; }
+html.xmas .nav.scrolled { top: 14px; }
+html.xmas .hero { margin-top: 26px; }
+
+/* Warm red, gold and pine light at the top of every page (the headlines stay as they are). */
+html.xmas body::before { content: ''; position: absolute; inset: 0 0 auto; height: 900px; z-index: -1; pointer-events: none;
+  background:
+    radial-gradient(38% 34% at 18% 18%, rgba(200, 16, 46, .10), transparent 70%),
+    radial-gradient(34% 30% at 82% 14%, rgba(234, 179, 8, .12), transparent 70%),
+    radial-gradient(40% 36% at 50% 62%, rgba(22, 120, 70, .08), transparent 70%); }
+
+/* Snow lying on top of the main buttons and the app picture: drawn by
+   site.js on a canvas over each one's top edge (lit from above, a cool
+   shadow underneath, a couple of drips over the edge). */
+.xmas-cap { position: absolute; pointer-events: none; z-index: 2; }
+html.xmas .btn-dark, html.xmas .stage-tilt, html.xmas .lib-toolbar, html.xmas .lib-howto-card, html.xmas .ch-rel,
+html.xmas .g-before, html.xmas .p-part:first-of-type, html.xmas .g-cta-inner, html.xmas .nf-carousel { position: relative; }
+
+/* Snowy ground above the footer. */
+html.xmas .footer { position: relative; border-top-color: transparent; }
+html.xmas .footer::before { content: ''; position: absolute; left: 0; right: 0; top: -34px; height: 36px; pointer-events: none;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 36' preserveAspectRatio='none'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23ffffff'/%3E%3Cstop offset='1' stop-color='%23e3eaf3'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M0 26 C30 14 60 12 90 20 C120 8 160 6 190 18 C220 10 260 9 290 19 C320 11 360 10 400 22 L400 36 L0 36 Z' fill='url(%23g)'/%3E%3Cpath d='M0 26 C30 14 60 12 90 20 C120 8 160 6 190 18 C220 10 260 9 290 19 C320 11 360 10 400 22' fill='none' stroke='%23c6d3e3' stroke-width='.6' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E") center bottom / 100% 100% no-repeat; }
+/* At night the snow is not paper-white: dimmer on the dark theme. */
+:root[data-theme="dark"].xmas .footer::before { opacity: .55; }
+@media (prefers-color-scheme: dark) { :root.xmas:not([data-theme="light"]) .footer::before { opacity: .55; } }
