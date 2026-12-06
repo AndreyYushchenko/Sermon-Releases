@@ -1,0 +1,58 @@
+{
+  "version": "0.8.0",
+  "build": 10,
+  "bytes": 73102071,
+  "apk": "sermon-remote.apk",
+  "notes": {
+    "ru": [
+      "Аккорды над словами в пульте, на планшете и в песнях, если включены на компьютере",
+      "Тональность песни на первом слайде",
+      "Обновления прямо в приложении"
+    ],
+    "uk": [
+      "Акорди над словами в пульті, на планшеті й у піснях, якщо увімкнені на комп’ютері",
+      "Тональність пісні на першому слайді",
+      "Оновлення прямо в застосунку"
+    ],
+    "en": [
+      "Chords over the words in the remote, on tablets and in songs, when they are on in Sermon",
+      "The song's key on the first slide",
+      "Updates right inside the app"
+    ],
+    "de": [
+      "Akkorde über dem Text in Fernbedienung, Tablet und Liedern, wenn sie am Computer an sind",
+      "Tonart des Liedes auf der ersten Folie",
+      "Updates direkt in der App"
+    ],
+    "pl": [
+      "Akordy nad tekstem w pilocie, na tablecie i w pieśniach, gdy są włączone na komputerze",
+      "Tonacja pieśni na pierwszym slajdzie",
+      "Aktualizacje prosto w aplikacji"
+    ],
+    "ro": [
+      "Acorduri deasupra versurilor în telecomandă, pe tabletă și în cântări, când sunt pornite pe computer",
+      "Tonalitatea cântării pe primul diapozitiv",
+      "Actualizări direct în aplicație"
+    ],
+    "es": [
+      "Acordes sobre la letra en el control, la tableta y los cantos, si están activados en el ordenador",
+      "La tonalidad del canto en la primera diapositiva",
+      "Actualizaciones dentro de la app"
+    ],
+    "ko": [
+      "컴퓨터에서 켜면 리모컨, 태블릿, 곡에서 가사 위에 코드 표시",
+      "첫 슬라이드에 곡의 조",
+      "앱 안에서 바로 업데이트"
+    ],
+    "pt": [
+      "Acordes sobre a letra no controle, no tablet e nos cânticos, quando ligados no computador",
+      "O tom do cântico no primeiro slide",
+      "Atualizações dentro do app"
+    ],
+    "fr": [
+      "Accords au-dessus des paroles dans la télécommande, sur tablette et dans les chants, s'ils sont activés sur l'ordinateur",
+      "La tonalité du chant sur la première diapositive",
+      "Mises à jour directement dans l'application"
+    ]
+  }
+}

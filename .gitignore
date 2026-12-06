@@ -1,2 +1,5 @@
 .vercel
 .env*
+
+# The Android remote is uploaded with the site, never committed (a 20+ MB binary).
+android/*.apk
