@@ -424,6 +424,10 @@ p { text-wrap: pretty; }
 
 /* ---- Languages ---- */
 .langs { padding: 160px 0 0; text-align: center; }
+/* "Частые вопросы" on the home page (the guide's .g-faq cards). */
+.home-faq { padding: 150px 0 0; }
+.home-faq-list { max-width: 820px; margin: 44px auto 0; }
+.home-faq-list .g-faq-body p { margin: 0; color: var(--ink-2); line-height: 1.6; }
 .lang-cloud { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; max-width: 860px; margin: 40px auto 0; }
 .lang-cloud span { padding: 12px 20px; border-radius: 999px; background: var(--card); box-shadow: 0 0 0 1px var(--line); font-size: 17px; font-weight: 600; }
 
