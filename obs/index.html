@@ -33,6 +33,7 @@
 <script>(function(){try{var L=["en", "uk", "ru", "de", "pl", "ro", "es", "ko", "pt", "fr"],s=null;try{localStorage.removeItem("sermon-lang");s=localStorage.getItem("sermon-site-lang")}catch(e){}var w=s;if(!w){var n=navigator.languages||[navigator.language||"en"];for(var i=0;i<n.length;i++){var c=String(n[i]).toLowerCase().split("-")[0];if(L.indexOf(c)>=0){w=c;break}}if(!w||w==="en"){var z="";try{z=Intl.DateTimeFormat().resolvedOptions().timeZone||""}catch(e){}var Z={"Kyiv": "uk", "Kiev": "uk", "Uzhgorod": "uk", "Zaporozhye": "uk", "Moscow": "ru", "Minsk": "ru", "Almaty": "ru", "Warsaw": "pl", "Bucharest": "ro", "Chisinau": "ro", "Berlin": "de", "Vienna": "de", "Zurich": "de", "Madrid": "es", "Mexico_City": "es", "Buenos_Aires": "es", "Bogota": "es", "Lisbon": "pt", "Sao_Paulo": "pt", "Paris": "fr", "Seoul": "ko"};for(var k in Z){if(z.indexOf(k)>=0&&L.indexOf(Z[k])>=0){w=Z[k];break}}}}if(w&&w!=="en"&&L.indexOf(w)>=0)location.replace("../"+w+"/obs/"+location.hash)}catch(e){}})();</script>
 <script>try{var t=localStorage.getItem('sermon-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 <link rel="icon" type="image/png" href="../assets/favicon.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="preload" href="../assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../site.css?v=cab7f5d7d7">
 </head>
