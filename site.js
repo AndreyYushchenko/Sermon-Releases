@@ -296,7 +296,7 @@
     if (a.tagName !== 'A') return;
     if (phone) { e.preventDefault(); showDialog(mobileDialog); return; }
     if (!a.href.includes('/releases/download/') || !downloadDialog) return;
-    downloadDialog.dataset.os = osOf(a);
+    downloadDialog.dataset.os = osOf(a) === 'mac-old' ? 'mac' : osOf(a);
     const again = downloadDialog.querySelector('.dl-again');
     if (again) again.href = a.href;
     setTimeout(() => showDialog(downloadDialog), 150);
@@ -307,7 +307,8 @@
     .then((releases) => {
       const release = releases.find((r) => !r.draft && r.assets && r.assets.length);
       if (!release) return;
-      const file = { windows: release.assets.find((a) => /setup.*\.exe$/i.test(a.name)), mac: release.assets.find((a) => /\.dmg$/i.test(a.name)) };
+      const named = (re) => release.assets.find((a) => re.test(a.name));
+      const file = { windows: named(/setup.*\.exe$/i), mac: named(/\.dmg$/i), 'mac-old': named(/macos-10.*\.zip$/i) };
       document.querySelectorAll('a[data-os], a[data-download]').forEach((a) => { const f = file[osOf(a)]; if (f) a.href = f.browser_download_url; });
       // The greeting shows today's version.
       const version = release.tag_name.replace(/^v/i, '').replace(/-/g, ' ');

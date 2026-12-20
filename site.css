@@ -433,16 +433,19 @@ p { text-wrap: pretty; }
 
 /* ---- Download ---- */
 .download { padding: 160px 0 0; }
-.dl { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 52px; }
+.dl { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin-top: 52px; }
 @media (max-width: 1180px) { .dl { grid-template-columns: repeat(2, 1fr); } }
-.dl-card { border-radius: var(--r-lg); background: var(--card); box-shadow: 0 0 0 1px var(--line), var(--card-shadow); padding: 34px; display: flex; flex-direction: column; gap: 6px; }
+.dl-card { border-radius: var(--r-lg); background: var(--card); box-shadow: 0 0 0 1px var(--line), var(--card-shadow); padding: 28px; display: flex; flex-direction: column; gap: 6px; }
 .dl-card svg.os { width: 40px; height: 40px; }
 .dl-card h3 { margin-top: 18px; font-size: 28px; font-weight: 750; letter-spacing: -.03em; }
 .dl-card p { color: var(--ink-3); }
-.dl-card .btn { margin-top: auto; align-self: flex-start; }
+.dl-card .btn { margin-top: auto; align-self: stretch; height: auto; min-height: 52px; padding: 8px 8px; font-size: 15px; line-height: 1.2; text-align: center; white-space: normal; }
 .dl-card p { margin-bottom: 26px; }
 .dl-card .soon { color: var(--ink-3); cursor: default; box-shadow: 0 0 0 1px var(--line-2); }
 .dl-card .soon:hover { transform: none; }
+/* The Mac card has two versions: macOS 13+ and the one for older Macs. */
+.dl-card .dl-second { margin: 18px 0 8px; }
+.dl-card .dl-second + .btn { margin-top: 0; }
 .dl-note { margin-top: 20px; text-align: center; color: var(--ink-3); font-size: 15px; }
 .dl-note a { color: var(--ink); font-weight: 600; }
 

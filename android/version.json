@@ -1,58 +1,68 @@
 {
-  "version": "0.8.0",
-  "build": 10,
-  "bytes": 73102071,
+  "version": "0.8.2",
+  "build": 13,
+  "bytes": 73201083,
   "apk": "sermon-remote.apk",
   "notes": {
     "ru": [
-      "Аккорды над словами в пульте, на планшете и в песнях, если включены на компьютере",
-      "Тональность песни на первом слайде",
-      "Обновления прямо в приложении"
+      "Песни в плейлист с телефона: кнопка у песни на телефоне добавляет её в плейлист или создаёт новый",
+      "Что ищете в песнях или Библии на телефоне, Sermon сразу ищет и на компьютере",
+      "Экран сцены показывает видео, таймер, картинки и следующий слайд",
+      "Место из Библии крупно на экране сцены"
     ],
     "uk": [
-      "Акорди над словами в пульті, на планшеті й у піснях, якщо увімкнені на комп’ютері",
-      "Тональність пісні на першому слайді",
-      "Оновлення прямо в застосунку"
+      "Пісні в плейлист з телефону: кнопка біля пісні на телефоні додає її в плейлист або створює новий",
+      "Що шукаєте в піснях або Біблії на телефоні, Sermon одразу шукає й на комп’ютері",
+      "Екран сцени показує відео, таймер, зображення й наступний слайд",
+      "Місце з Біблії великим шрифтом на екрані сцени"
     ],
     "en": [
-      "Chords over the words in the remote, on tablets and in songs, when they are on in Sermon",
-      "The song's key on the first slide",
-      "Updates right inside the app"
+      "Songs into a playlist from the phone: a button beside each song on the phone adds it to a playlist or makes a new one",
+      "What you search for in songs or the Bible on the phone, Sermon searches on the computer too",
+      "The stage screen shows videos, timers, pictures and the next slide",
+      "The Bible passage in large type on the stage screen"
     ],
     "de": [
-      "Akkorde über dem Text in Fernbedienung, Tablet und Liedern, wenn sie am Computer an sind",
-      "Tonart des Liedes auf der ersten Folie",
-      "Updates direkt in der App"
+      "Lieder vom Handy in die Playlist: Eine Taste neben dem Lied am Handy fügt es einer Playlist hinzu oder legt eine neue an",
+      "Was Sie am Handy in Liedern oder der Bibel suchen, sucht Sermon auch am Computer",
+      "Die Bühnenansicht zeigt Videos, Timer, Bilder und die nächste Folie",
+      "Die Bibelstelle groß in der Bühnenansicht"
     ],
     "pl": [
-      "Akordy nad tekstem w pilocie, na tablecie i w pieśniach, gdy są włączone na komputerze",
-      "Tonacja pieśni na pierwszym slajdzie",
-      "Aktualizacje prosto w aplikacji"
+      "Pieśni do playlisty z telefonu: przycisk przy pieśni w telefonie dodaje ją do playlisty lub tworzy nową",
+      "Czego szukasz w pieśniach lub Biblii w telefonie, Sermon szuka też na komputerze",
+      "Ekran sceny pokazuje wideo, timer, obrazy i następny slajd",
+      "Miejsce z Biblii dużą czcionką na ekranie sceny"
     ],
     "ro": [
-      "Acorduri deasupra versurilor în telecomandă, pe tabletă și în cântări, când sunt pornite pe computer",
-      "Tonalitatea cântării pe primul diapozitiv",
-      "Actualizări direct în aplicație"
+      "Cântări în listă de pe telefon: un buton lângă cântare pe telefon o adaugă într-o listă sau creează una nouă",
+      "Ce cauți în cântări sau în Biblie pe telefon, Sermon caută și pe computer",
+      "Ecranul de scenă arată videoclipuri, cronometrul, imagini și diapozitivul următor",
+      "Pasajul biblic cu litere mari pe ecranul de scenă"
     ],
     "es": [
-      "Acordes sobre la letra en el control, la tableta y los cantos, si están activados en el ordenador",
-      "La tonalidad del canto en la primera diapositiva",
-      "Actualizaciones dentro de la app"
+      "Cantos a la lista desde el teléfono: un botón junto al canto en el teléfono lo añade a una lista o crea una nueva",
+      "Lo que buscas en cantos o en la Biblia en el teléfono, Sermon también lo busca en el ordenador",
+      "La pantalla del escenario muestra vídeos, temporizadores, imágenes y la siguiente diapositiva",
+      "El pasaje bíblico en grande en la pantalla del escenario"
     ],
     "ko": [
-      "컴퓨터에서 켜면 리모컨, 태블릿, 곡에서 가사 위에 코드 표시",
-      "첫 슬라이드에 곡의 조",
-      "앱 안에서 바로 업데이트"
+      "휴대폰에서 재생목록에 곡 추가: 휴대폰의 곡 옆 버튼으로 재생목록에 추가하거나 새로 만듭니다",
+      "휴대폰에서 찬양이나 성경을 검색하면 컴퓨터의 Sermon에서도 바로 검색",
+      "무대 화면에 동영상, 타이머, 사진, 다음 슬라이드 표시",
+      "무대 화면에 성경 구절 위치를 크게 표시"
     ],
     "pt": [
-      "Acordes sobre a letra no controle, no tablet e nos cânticos, quando ligados no computador",
-      "O tom do cântico no primeiro slide",
-      "Atualizações dentro do app"
+      "Cânticos na lista pelo celular: um botão ao lado do cântico no celular o adiciona a uma lista ou cria uma nova",
+      "O que você busca em cânticos ou na Bíblia no celular, o Sermon busca também no computador",
+      "A tela do palco mostra vídeos, timers, imagens e o próximo slide",
+      "A passagem bíblica em letras grandes na tela do palco"
     ],
     "fr": [
-      "Accords au-dessus des paroles dans la télécommande, sur tablette et dans les chants, s'ils sont activés sur l'ordinateur",
-      "La tonalité du chant sur la première diapositive",
-      "Mises à jour directement dans l'application"
+      "Des chants dans la playlist depuis le téléphone: un bouton à côté du chant sur le téléphone l’ajoute à une playlist ou en crée une",
+      "Ce que vous cherchez dans les chants ou la Bible sur le téléphone, Sermon le cherche aussi sur l'ordinateur",
+      "L'écran de scène montre les vidéos, les minuteurs, les images et la diapositive suivante",
+      "Le passage biblique en grand sur l'écran de scène"
     ]
   }
 }
